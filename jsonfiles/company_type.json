@@ -1,0 +1,764 @@
+[
+	{
+		"ID" : 1101,
+		"COUNTRY_CODE" : "GB",
+		"ENGLISH_TEXT" : "Limited",
+		"LOCAL_TEXT" : "Limited"
+	},
+	{
+		"ID" : 1102,
+		"COUNTRY_CODE" : "GB",
+		"ENGLISH_TEXT" : "Charity",
+		"LOCAL_TEXT" : "Charity"
+	},
+	{
+		"ID" : 1103,
+		"COUNTRY_CODE" : "GB",
+		"ENGLISH_TEXT" : "Sole Trader",
+		"LOCAL_TEXT" : "Sole Trader"
+	},
+	{
+		"ID" : 1104,
+		"COUNTRY_CODE" : "GB",
+		"ENGLISH_TEXT" : "Partnership",
+		"LOCAL_TEXT" : "Partnership"
+	},
+	{
+		"ID" : 1105,
+		"COUNTRY_CODE" : "GB",
+		"ENGLISH_TEXT" : "Corporate Trust",
+		"LOCAL_TEXT" : "Corporate Trust"
+	},
+	{
+		"ID" : 1106,
+		"COUNTRY_CODE" : "GB",
+		"ENGLISH_TEXT" : "Private Trust",
+		"LOCAL_TEXT" : "Private Trust"
+	},
+	{
+		"ID" : 1107,
+		"COUNTRY_CODE" : "GB",
+		"ENGLISH_TEXT" : "Unincorporated",
+		"LOCAL_TEXT" : "Unincorporated"
+	},
+	{
+		"ID" : 1201,
+		"COUNTRY_CODE" : "NZ",
+		"ENGLISH_TEXT" : "Listed Public Company",
+		"LOCAL_TEXT" : "Listed Public Company"
+	},
+	{
+		"ID" : 1202,
+		"COUNTRY_CODE" : "NZ",
+		"ENGLISH_TEXT" : "Private Company",
+		"LOCAL_TEXT" : "Private Company"
+	},
+	{
+		"ID" : 1203,
+		"COUNTRY_CODE" : "NZ",
+		"ENGLISH_TEXT" : "Partnership",
+		"LOCAL_TEXT" : "Partnership"
+	},
+	{
+		"ID" : 1301,
+		"COUNTRY_CODE" : "AU",
+		"ENGLISH_TEXT" : "Private Company",
+		"LOCAL_TEXT" : "Private Company"
+	},
+	{
+		"ID" : 1302,
+		"COUNTRY_CODE" : "AU",
+		"ENGLISH_TEXT" : "Listed Public Company",
+		"LOCAL_TEXT" : "Listed Public Company"
+	},
+	{
+		"ID" : 1303,
+		"COUNTRY_CODE" : "AU",
+		"ENGLISH_TEXT" : "Partnership",
+		"LOCAL_TEXT" : "Partnership"
+	},
+	{
+		"ID" : 1401,
+		"COUNTRY_CODE" : "US",
+		"ENGLISH_TEXT" : "Corporation",
+		"LOCAL_TEXT" : "Corporation"
+	},
+	{
+		"ID" : 1402,
+		"COUNTRY_CODE" : "US",
+		"ENGLISH_TEXT" : "Limited Liability Company",
+		"LOCAL_TEXT" : "Limited Liability Company"
+	},
+	{
+		"ID" : 1403,
+		"COUNTRY_CODE" : "US",
+		"ENGLISH_TEXT" : "Partnership - General",
+		"LOCAL_TEXT" : "Partnership - General"
+	},
+	{
+		"ID" : 1404,
+		"COUNTRY_CODE" : "US",
+		"ENGLISH_TEXT" : "Limited Liability Partnership",
+		"LOCAL_TEXT" : "Limited Liability Partnership"
+	},
+	{
+		"ID" : 1405,
+		"COUNTRY_CODE" : "US",
+		"ENGLISH_TEXT" : "Sole Proprietorship",
+		"LOCAL_TEXT" : "Sole Proprietorship"
+	},
+	{
+		"ID" : 1501,
+		"COUNTRY_CODE" : "CA",
+		"ENGLISH_TEXT" : "Association",
+		"LOCAL_TEXT" : "Association"
+	},
+	{
+		"ID" : 1502,
+		"COUNTRY_CODE" : "CA",
+		"ENGLISH_TEXT" : "Partnership",
+		"LOCAL_TEXT" : "Partnership"
+	},
+	{
+		"ID" : 1503,
+		"COUNTRY_CODE" : "CA",
+		"ENGLISH_TEXT" : "Private Corporation",
+		"LOCAL_TEXT" : "Private Corporation"
+	},
+	{
+		"ID" : 1504,
+		"COUNTRY_CODE" : "CA",
+		"ENGLISH_TEXT" : "Public Body",
+		"LOCAL_TEXT" : "Public Body"
+	},
+	{
+		"ID" : 1505,
+		"COUNTRY_CODE" : "CA",
+		"ENGLISH_TEXT" : "Public Corporation",
+		"LOCAL_TEXT" : "Public Corporation"
+	},
+	{
+		"ID" : 1506,
+		"COUNTRY_CODE" : "CA",
+		"ENGLISH_TEXT" : "Sole Proprietor",
+		"LOCAL_TEXT" : "Sole Proprietor"
+	},
+	{
+		"ID" : 1507,
+		"COUNTRY_CODE" : "CA",
+		"ENGLISH_TEXT" : "Trust\/Chrarity",
+		"LOCAL_TEXT" : "Trust\/Chrarity"
+	},
+	{
+		"ID" : 1601,
+		"COUNTRY_CODE" : "NL",
+		"ENGLISH_TEXT" : "Sole Trader",
+		"LOCAL_TEXT" : "Eenmanszaak"
+	},
+	{
+		"ID" : 1602,
+		"COUNTRY_CODE" : "NL",
+		"ENGLISH_TEXT" : "General Partnership",
+		"LOCAL_TEXT" : "Vennootschap onder firma (vof)"
+	},
+	{
+		"ID" : 1603,
+		"COUNTRY_CODE" : "NL",
+		"ENGLISH_TEXT" : "Limited Partnership",
+		"LOCAL_TEXT" : "Commanditaire vennootschap (cv)"
+	},
+	{
+		"ID" : 1604,
+		"COUNTRY_CODE" : "NL",
+		"ENGLISH_TEXT" : "Group Practice (of professionals)",
+		"LOCAL_TEXT" : "Maatschap"
+	},
+	{
+		"ID" : 1605,
+		"COUNTRY_CODE" : "NL",
+		"ENGLISH_TEXT" : "LTD",
+		"LOCAL_TEXT" : "Besloten Vennootschap (B.V)"
+	},
+	{
+		"ID" : 1606,
+		"COUNTRY_CODE" : "NL",
+		"ENGLISH_TEXT" : "PLC",
+		"LOCAL_TEXT" : "Naamloze Vennootschap (N.V.)"
+	},
+	{
+		"ID" : 1607,
+		"COUNTRY_CODE" : "NL",
+		"ENGLISH_TEXT" : "Foundation",
+		"LOCAL_TEXT" : "Stichting"
+	},
+	{
+		"ID" : 1701,
+		"COUNTRY_CODE" : "DE",
+		"ENGLISH_TEXT" : "Sole Trader",
+		"LOCAL_TEXT" : "Einzelunternehmen"
+	},
+	{
+		"ID" : 1702,
+		"COUNTRY_CODE" : "DE",
+		"ENGLISH_TEXT" : "Private Limited Company (Ltd.)",
+		"LOCAL_TEXT" : "Gesellschaft mit beschränkter Haftung (GmbH)"
+	},
+	{
+		"ID" : 1703,
+		"COUNTRY_CODE" : "DE",
+		"ENGLISH_TEXT" : "Publicly Traded Partnership",
+		"LOCAL_TEXT" : "Kommanditgesellschaft (KG)"
+	},
+	{
+		"ID" : 1704,
+		"COUNTRY_CODE" : "DE",
+		"ENGLISH_TEXT" : "Public Limited Company (plc)",
+		"LOCAL_TEXT" : "Aktiengesellschaft (AG)"
+	},
+	{
+		"ID" : 1705,
+		"COUNTRY_CODE" : "DE",
+		"ENGLISH_TEXT" : "Partnerships",
+		"LOCAL_TEXT" : "Personengesellschaften"
+	},
+	{
+		"ID" : 1706,
+		"COUNTRY_CODE" : "DE",
+		"ENGLISH_TEXT" : "Entrepreneurship Company (with limited liability)",
+		"LOCAL_TEXT" : "Unternehmergesellschaft mit beschränkter Haftung (UG)"
+	},
+	{
+		"ID" : 1707,
+		"COUNTRY_CODE" : "DE",
+		"ENGLISH_TEXT" : "Charity",
+		"LOCAL_TEXT" : "Wohltätigkeitsorganisation"
+	},
+	{
+		"ID" : 1801,
+		"COUNTRY_CODE" : "FR",
+		"ENGLISH_TEXT" : "Public Limited Company\/Subsidiary",
+		"LOCAL_TEXT" : "Société par Actions Simplifiées (SAS)"
+	},
+	{
+		"ID" : 1802,
+		"COUNTRY_CODE" : "FR",
+		"ENGLISH_TEXT" : "Private Limited Company",
+		"LOCAL_TEXT" : "Société à Responsabilité Limitée (SARL)"
+	},
+	{
+		"ID" : 1803,
+		"COUNTRY_CODE" : "FR",
+		"ENGLISH_TEXT" : "Public Limited Company",
+		"LOCAL_TEXT" : "Société Anonyme (SA)"
+	},
+	{
+		"ID" : 1804,
+		"COUNTRY_CODE" : "FR",
+		"ENGLISH_TEXT" : "Sole Proprietorship",
+		"LOCAL_TEXT" : "Profession libérale"
+	},
+	{
+		"ID" : 1805,
+		"COUNTRY_CODE" : "FR",
+		"ENGLISH_TEXT" : "Investment Trust",
+		"LOCAL_TEXT" : "Société d'investissement à capital fixe"
+	},
+	{
+		"ID" : 1806,
+		"COUNTRY_CODE" : "FR",
+		"ENGLISH_TEXT" : "Partnerships",
+		"LOCAL_TEXT" : "Société de personnes"
+	},
+	{
+		"ID" : 1901,
+		"COUNTRY_CODE" : "CH",
+		"ENGLISH_TEXT" : "Plc",
+		"LOCAL_TEXT" : "Aktiengesellschaft (AG)"
+	},
+	{
+		"ID" : 1902,
+		"COUNTRY_CODE" : "CH",
+		"ENGLISH_TEXT" : "Private Limited Company, Ltd.",
+		"LOCAL_TEXT" : "Gesellschaft mit beschränkter Haftung (GmbH)"
+	},
+	{
+		"ID" : 1903,
+		"COUNTRY_CODE" : "CH",
+		"ENGLISH_TEXT" : "Foundation",
+		"LOCAL_TEXT" : "Stiftung"
+	},
+	{
+		"ID" : 1904,
+		"COUNTRY_CODE" : "CH",
+		"ENGLISH_TEXT" : "Partnership",
+		"LOCAL_TEXT" : "Rechsgemeinschaft"
+	},
+	{
+		"ID" : 1905,
+		"COUNTRY_CODE" : "CH",
+		"ENGLISH_TEXT" : "Sole Proprietorship",
+		"LOCAL_TEXT" : "Einzelfirma"
+	},
+	{
+		"ID" : 1906,
+		"COUNTRY_CODE" : "CH",
+		"ENGLISH_TEXT" : "PTP",
+		"LOCAL_TEXT" : "Kommanditaktiengesellschaft (KomAG)"
+	},
+	{
+		"ID" : 1907,
+		"COUNTRY_CODE" : "CH",
+		"ENGLISH_TEXT" : "LP",
+		"LOCAL_TEXT" : "Kommanditgesellschaft"
+	},
+	{
+		"ID" : 1908,
+		"COUNTRY_CODE" : "CH",
+		"ENGLISH_TEXT" : "Non-Profit Association",
+		"LOCAL_TEXT" : "Verein"
+	},
+	{
+		"ID" : 2001,
+		"COUNTRY_CODE" : "ES",
+		"ENGLISH_TEXT" : "LTD",
+		"LOCAL_TEXT" : "Sociedad de responsabilidad limitada"
+	},
+	{
+		"ID" : 2002,
+		"COUNTRY_CODE" : "ES",
+		"ENGLISH_TEXT" : "PLC",
+		"LOCAL_TEXT" : "Sociedad anónima"
+	},
+	{
+		"ID" : 2003,
+		"COUNTRY_CODE" : "ES",
+		"ENGLISH_TEXT" : "Limited Partnership",
+		"LOCAL_TEXT" : "Sociedad comanditaria por acciones"
+	},
+	{
+		"ID" : 2004,
+		"COUNTRY_CODE" : "ES",
+		"ENGLISH_TEXT" : "Sole Trader",
+		"LOCAL_TEXT" : "Autonomo"
+	},
+	{
+		"ID" : 2005,
+		"COUNTRY_CODE" : "ES",
+		"ENGLISH_TEXT" : "Cooperative",
+		"LOCAL_TEXT" : "Sociedad Cooperativa"
+	},
+	{
+		"ID" : 2006,
+		"COUNTRY_CODE" : "ES",
+		"ENGLISH_TEXT" : "Foundations and Associations",
+		"LOCAL_TEXT" : "Fundaciones y Asociaciones"
+	},
+	{
+		"ID" : 2007,
+		"COUNTRY_CODE" : "ES",
+		"ENGLISH_TEXT" : "Limited Liability Sports Corporation",
+		"LOCAL_TEXT" : "Sociedad Anónima Deportiva"
+	},
+	{
+		"ID" : 2008,
+		"COUNTRY_CODE" : "ES",
+		"ENGLISH_TEXT" : "Labour Limited Corporation",
+		"LOCAL_TEXT" : "Sociedad Limitada Laboral"
+	},
+	{
+		"ID" : 2009,
+		"COUNTRY_CODE" : "ES",
+		"ENGLISH_TEXT" : "General Partnership",
+		"LOCAL_TEXT" : "Sociedad Colectiva"
+	},
+	{
+		"ID" : 2101,
+		"COUNTRY_CODE" : "IT",
+		"ENGLISH_TEXT" : "LTD",
+		"LOCAL_TEXT" : "Società a responsabilitá limitata (S.r.L)"
+	},
+	{
+		"ID" : 2102,
+		"COUNTRY_CODE" : "IT",
+		"ENGLISH_TEXT" : "PLC",
+		"LOCAL_TEXT" : "Società per azioni"
+	},
+	{
+		"ID" : 2103,
+		"COUNTRY_CODE" : "IT",
+		"ENGLISH_TEXT" : "Publicly Traded Partnership",
+		"LOCAL_TEXT" : "Società in accomandita per azioni"
+	},
+	{
+		"ID" : 2104,
+		"COUNTRY_CODE" : "IT",
+		"ENGLISH_TEXT" : "Sole Trader",
+		"LOCAL_TEXT" : "Imprenditore"
+	},
+	{
+		"ID" : 2105,
+		"COUNTRY_CODE" : "IT",
+		"ENGLISH_TEXT" : "Partnerships",
+		"LOCAL_TEXT" : "Società di persone"
+	},
+	{
+		"ID" : 2201,
+		"COUNTRY_CODE" : "IE",
+		"ENGLISH_TEXT" : "Limited Company",
+		"LOCAL_TEXT" : "Limited Company"
+	},
+	{
+		"ID" : 2202,
+		"COUNTRY_CODE" : "IE",
+		"ENGLISH_TEXT" : "Sole Trader",
+		"LOCAL_TEXT" : "Sole Trader"
+	},
+	{
+		"ID" : 2203,
+		"COUNTRY_CODE" : "IE",
+		"ENGLISH_TEXT" : "Partnership",
+		"LOCAL_TEXT" : "Partnership"
+	},
+	{
+		"ID" : 2204,
+		"COUNTRY_CODE" : "IE",
+		"ENGLISH_TEXT" : "Corporate Trust",
+		"LOCAL_TEXT" : "Corporate Trust"
+	},
+	{
+		"ID" : 2205,
+		"COUNTRY_CODE" : "IE",
+		"ENGLISH_TEXT" : "Charity",
+		"LOCAL_TEXT" : "Charity"
+	},
+	{
+		"ID" : 2206,
+		"COUNTRY_CODE" : "IE",
+		"ENGLISH_TEXT" : "Private Trust",
+		"LOCAL_TEXT" : "Private Trust"
+	},
+	{
+		"ID" : 2207,
+		"COUNTRY_CODE" : "IE",
+		"ENGLISH_TEXT" : "Unincorporated",
+		"LOCAL_TEXT" : "Unincorporated"
+	},
+	{
+		"ID" : 2301,
+		"COUNTRY_CODE" : "NO",
+		"ENGLISH_TEXT" : "Ltd",
+		"LOCAL_TEXT" : "Aksjeselskap (AS)"
+	},
+	{
+		"ID" : 2302,
+		"COUNTRY_CODE" : "NO",
+		"ENGLISH_TEXT" : "PLC",
+		"LOCAL_TEXT" : "Allmennaksjeselskap (ASA)"
+	},
+	{
+		"ID" : 2303,
+		"COUNTRY_CODE" : "NO",
+		"ENGLISH_TEXT" : "Sole Trader",
+		"LOCAL_TEXT" : "Enkeltpersonforetak"
+	},
+	{
+		"ID" : 2304,
+		"COUNTRY_CODE" : "NO",
+		"ENGLISH_TEXT" : "Limited Partnership",
+		"LOCAL_TEXT" : "Kommandittselskap (KS)"
+	},
+	{
+		"ID" : 2305,
+		"COUNTRY_CODE" : "NO",
+		"ENGLISH_TEXT" : "General Partnership with Mutual Liability",
+		"LOCAL_TEXT" : "Ansvarlig selskap (ANS)"
+	},
+	{
+		"ID" : 2401,
+		"COUNTRY_CODE" : "SE",
+		"ENGLISH_TEXT" : "LTD",
+		"LOCAL_TEXT" : "Aktiebolag (AB)"
+	},
+	{
+		"ID" : 2402,
+		"COUNTRY_CODE" : "SE",
+		"ENGLISH_TEXT" : "PLC",
+		"LOCAL_TEXT" : "Publikt aktiebolag "
+	},
+	{
+		"ID" : 2403,
+		"COUNTRY_CODE" : "SE",
+		"ENGLISH_TEXT" : "Sole Trader",
+		"LOCAL_TEXT" : "Enskild firma"
+	},
+	{
+		"ID" : 2404,
+		"COUNTRY_CODE" : "SE",
+		"ENGLISH_TEXT" : "General Partnership",
+		"LOCAL_TEXT" : "Handelsbolag (HB) "
+	},
+	{
+		"ID" : 2405,
+		"COUNTRY_CODE" : "SE",
+		"ENGLISH_TEXT" : "Limited Partnership",
+		"LOCAL_TEXT" : "Kommanditbolag (KB) "
+	},
+	{
+		"ID" : 2406,
+		"COUNTRY_CODE" : "SE",
+		"ENGLISH_TEXT" : "Foundation",
+		"LOCAL_TEXT" : "Stiftelse"
+	},
+	{
+		"ID" : 2501,
+		"COUNTRY_CODE" : "DK",
+		"ENGLISH_TEXT" : "Public Limited Company",
+		"LOCAL_TEXT" : "Aktieselskab (A\/S)"
+	},
+	{
+		"ID" : 2502,
+		"COUNTRY_CODE" : "DK",
+		"ENGLISH_TEXT" : "Limited Partnership",
+		"LOCAL_TEXT" : "Kommanditselskab (K\/S)"
+	},
+	{
+		"ID" : 2503,
+		"COUNTRY_CODE" : "DK",
+		"ENGLISH_TEXT" : "Private Limited Company",
+		"LOCAL_TEXT" : "Anpartsselskab (ApS)"
+	},
+	{
+		"ID" : 2504,
+		"COUNTRY_CODE" : "DK",
+		"ENGLISH_TEXT" : "Sole Proprietorship",
+		"LOCAL_TEXT" : "Enkeltmandsvirksomhed"
+	},
+	{
+		"ID" : 2505,
+		"COUNTRY_CODE" : "DK",
+		"ENGLISH_TEXT" : "Association",
+		"LOCAL_TEXT" : "Forening"
+	},
+	{
+		"ID" : 2506,
+		"COUNTRY_CODE" : "DK",
+		"ENGLISH_TEXT" : "General Partnership",
+		"LOCAL_TEXT" : "Interessentskab"
+	},
+	{
+		"ID" : 2507,
+		"COUNTRY_CODE" : "DK",
+		"ENGLISH_TEXT" : "Limited Liability Company",
+		"LOCAL_TEXT" : "Selskab med begrænset ansvar (SMBA)"
+	},
+	{
+		"ID" : 2601,
+		"COUNTRY_CODE" : "FI",
+		"ENGLISH_TEXT" : "LTD",
+		"LOCAL_TEXT" : "Osakeythiö (Oy)"
+	},
+	{
+		"ID" : 2602,
+		"COUNTRY_CODE" : "FI",
+		"ENGLISH_TEXT" : "PLC",
+		"LOCAL_TEXT" : "Julkinen osakeyhtiö (Oyj)"
+	},
+	{
+		"ID" : 2603,
+		"COUNTRY_CODE" : "FI",
+		"ENGLISH_TEXT" : "General Partnership (use optional)",
+		"LOCAL_TEXT" : "Avoin yhtiö, Swedish: Öppet bolag (Ay)"
+	},
+	{
+		"ID" : 2604,
+		"COUNTRY_CODE" : "FI",
+		"ENGLISH_TEXT" : "Limited Partnership",
+		"LOCAL_TEXT" : "Kommandiittiyhtiö (Ky)"
+	},
+	{
+		"ID" : 2605,
+		"COUNTRY_CODE" : "FI",
+		"ENGLISH_TEXT" : "Cooperative",
+		"LOCAL_TEXT" : "Osuuskunta (osk)"
+	},
+	{
+		"ID" : 2606,
+		"COUNTRY_CODE" : "FI",
+		"ENGLISH_TEXT" : "Sole Trader",
+		"LOCAL_TEXT" : "Yksityinen elinkeinonharjoittaja"
+	},
+	{
+		"ID" : 2701,
+		"COUNTRY_CODE" : "AT",
+		"ENGLISH_TEXT" : "PLC",
+		"LOCAL_TEXT" : "Aktiengesellschaft (AG)"
+	},
+	{
+		"ID" : 2702,
+		"COUNTRY_CODE" : "AT",
+		"ENGLISH_TEXT" : "LTD",
+		"LOCAL_TEXT" : "Gesellschaft mit beschränkter Haftung"
+	},
+	{
+		"ID" : 2703,
+		"COUNTRY_CODE" : "AT",
+		"ENGLISH_TEXT" : "Sole Trader",
+		"LOCAL_TEXT" : "Eingetragenes Einzelunternehmen (e.U. )"
+	},
+	{
+		"ID" : 2704,
+		"COUNTRY_CODE" : "AT",
+		"ENGLISH_TEXT" : "Partnerships",
+		"LOCAL_TEXT" : "Personengesellschaften"
+	},
+	{
+		"ID" : 2705,
+		"COUNTRY_CODE" : "AT",
+		"ENGLISH_TEXT" : "General Partnership",
+		"LOCAL_TEXT" : "Offene Gesellschaft (OG) "
+	},
+	{
+		"ID" : 2706,
+		"COUNTRY_CODE" : "AT",
+		"ENGLISH_TEXT" : "Limited Partnership",
+		"LOCAL_TEXT" : "Kommanditgesellschaft (KG)"
+	},
+	{
+		"ID" : 2801,
+		"COUNTRY_CODE" : "BE",
+		"ENGLISH_TEXT" : "LTD",
+		"LOCAL_TEXT" : "Besloten vennootschap met beperkte aansprakelijkheid "
+	},
+	{
+		"ID" : 2802,
+		"COUNTRY_CODE" : "BE",
+		"ENGLISH_TEXT" : "PLC",
+		"LOCAL_TEXT" : "Naamloze vennootschap "
+	},
+	{
+		"ID" : 2803,
+		"COUNTRY_CODE" : "BE",
+		"ENGLISH_TEXT" : "Publicly Traded Partnership",
+		"LOCAL_TEXT" : "Commanditaire vennootschap op aandelen "
+	},
+	{
+		"ID" : 2804,
+		"COUNTRY_CODE" : "BE",
+		"ENGLISH_TEXT" : "Sole Trader",
+		"LOCAL_TEXT" : "Eenmanszaak "
+	},
+	{
+		"ID" : 2805,
+		"COUNTRY_CODE" : "BE",
+		"ENGLISH_TEXT" : "General Partnership",
+		"LOCAL_TEXT" : "Vennootschap onder firma (VOF) "
+	},
+	{
+		"ID" : 2806,
+		"COUNTRY_CODE" : "BE",
+		"ENGLISH_TEXT" : "Limited Partnership",
+		"LOCAL_TEXT" : "Gewone commanditaire vennootschap (Comm.V) "
+	},
+	{
+		"ID" : 2901,
+		"COUNTRY_CODE" : "PT",
+		"ENGLISH_TEXT" : "PLC",
+		"LOCAL_TEXT" : "Sociedade Anónima (SA)"
+	},
+	{
+		"ID" : 2902,
+		"COUNTRY_CODE" : "PT",
+		"ENGLISH_TEXT" : "Limited Partnership",
+		"LOCAL_TEXT" : "Sociedade em comandita por acções"
+	},
+	{
+		"ID" : 2903,
+		"COUNTRY_CODE" : "PT",
+		"ENGLISH_TEXT" : "Limited Liability Cooperative",
+		"LOCAL_TEXT" : "Cooperativa de Responsabilidade Limitada (CLR)"
+	},
+	{
+		"ID" : 2904,
+		"COUNTRY_CODE" : "PT",
+		"ENGLISH_TEXT" : "LTD",
+		"LOCAL_TEXT" : "Limitada (Lda)"
+	},
+	{
+		"ID" : 2905,
+		"COUNTRY_CODE" : "PT",
+		"ENGLISH_TEXT" : "Publicaly Traded Corporation",
+		"LOCAL_TEXT" : "S.A., Sociedade Aberta"
+	},
+	{
+		"ID" : 2906,
+		"COUNTRY_CODE" : "PT",
+		"ENGLISH_TEXT" : "Privately Held (closely held) corporation",
+		"LOCAL_TEXT" : "S.F., Sociedade Fechada"
+	},
+	{
+		"ID" : 2907,
+		"COUNTRY_CODE" : "PT",
+		"ENGLISH_TEXT" : "Sole Trader",
+		"LOCAL_TEXT" : "Comerciante único"
+	},
+	{
+		"ID" : 3001,
+		"COUNTRY_CODE" : "LU",
+		"ENGLISH_TEXT" : "Ltd",
+		"LOCAL_TEXT" : "Société à responsabilité limitée (S.A.R.L)"
+	},
+	{
+		"ID" : 3002,
+		"COUNTRY_CODE" : "LU",
+		"ENGLISH_TEXT" : "PLC",
+		"LOCAL_TEXT" : "Société anonyme (SA)"
+	},
+	{
+		"ID" : 3003,
+		"COUNTRY_CODE" : "LU",
+		"ENGLISH_TEXT" : "Limited Partnership",
+		"LOCAL_TEXT" : "Société en commandite simple (SCS)"
+	},
+	{
+		"ID" : 3101,
+		"COUNTRY_CODE" : "PL",
+		"ENGLISH_TEXT" : "Ltd",
+		"LOCAL_TEXT" : "Spólka z ograniczona odpowiedzialnoscia (Sp. z o.o.) "
+	},
+	{
+		"ID" : 3102,
+		"COUNTRY_CODE" : "PL",
+		"ENGLISH_TEXT" : "PLC",
+		"LOCAL_TEXT" : "Spólka akcyjna (S.A.)"
+	},
+	{
+		"ID" : 3103,
+		"COUNTRY_CODE" : "PL",
+		"ENGLISH_TEXT" : "Sole Partnership",
+		"LOCAL_TEXT" : "Jednoosobowa działalność gospodarcza"
+	},
+	{
+		"ID" : 3104,
+		"COUNTRY_CODE" : "PL",
+		"ENGLISH_TEXT" : "Limited Partnership with Shares",
+		"LOCAL_TEXT" : "Spółka komandytowo-akcyjna (S.K.A.)"
+	},
+	{
+		"ID" : 3105,
+		"COUNTRY_CODE" : "PL",
+		"ENGLISH_TEXT" : "General Partnership",
+		"LOCAL_TEXT" : "Spółka jawna (sp.j)"
+	},
+	{
+		"ID" : 3106,
+		"COUNTRY_CODE" : "PL",
+		"ENGLISH_TEXT" : "Limited Partnership",
+		"LOCAL_TEXT" : "Spółka komandytowa (sp.k)"
+	},
+	{
+		"ID" : 3107,
+		"COUNTRY_CODE" : "PL",
+		"ENGLISH_TEXT" : "Limited Liability Partnership",
+		"LOCAL_TEXT" : "Spółka partnerska (sp.p)"
+	}
+]

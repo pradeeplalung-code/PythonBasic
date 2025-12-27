@@ -1,0 +1,1 @@
+["Limited", "Charity", "Sole Trader", "Partnership", "Corporate Trust", "Private Trust", "Unincorporated"]
